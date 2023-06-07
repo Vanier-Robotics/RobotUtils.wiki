@@ -27,7 +27,43 @@ The file structure should look somewhat like this:
 
 # Making sure everything works
 Now, open the Arduino IDE and paste in the following sample code:
+```cpp
+#include <RobotUtils.h>
+#include <CrcLib.h>
 
+using namespace Crc;
+
+void onButtonPressed(bool isPressed)
+{
+  if (isPressed)
+  {
+    Serial.println("Button was pressed!");
+  }
+  else
+  {
+    Serial.println("Button was released!");
+  }
+}
+
+rou::Controller controller;
+
+void setup() {
+  Serial.begin(9600);
+
+  CrcLib::Initialize();
+
+  controller.bindButton(BUTTON::START, onButtonPressed);
+}
+
+void loop() {
+  CrcLib::Update();
+
+  if (CrcLib::IsCommValid())
+  {
+    controller.update();
+  }
+}
+```
 If you try compiling right away without changing the board, you should have the following error:
 
 This is normal. Now, try changing the board to `Arduino MEGA or MEGA ????`. Everything should compile successfully now.
