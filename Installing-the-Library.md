@@ -12,18 +12,30 @@ Then, extract both of the downloaded files in Arduino's `libraries` folder. On W
 
 ## 2. [Paul Stoffergen's Encoder library](https://www.arduino.cc/reference/en/libraries/encoder/)
 This library can be installed directly from Arduino's package manager. See the following screenshot for the installation procedure.
+[[img/install-encoder-lib.png|alt=encoder-library-installation-instructions]]
 
 # Installing RobotUtils
 This library can be installed similarly to `ArduinoExtra`. Navigate to the [releases]() page and download `RobotUtils.zip` under `v1.0.0 stable`. Note: this is the version that was used during the Avia 2023 competition. However, it is likely to be updated soon. Some tutorials will refer to a newer version, which can be downloaded under the `v1.1.0 unstable` section. Then, unzip it in the same `libraries` directory on the computer. In the end you should see the following folders:
-
-The file structure should look somewhat like this:
+[[img/libraries-folders.png|alt=libraries-folders]]
+You might have more if you have used Arduino in the past, but that will not cause any issues. The file structure should look somewhat like this:
 ```
 └─ libraries
+    ├─ ArduinoExtra
+    │   └─ ...
+    ├─ CrcDependency_Adafruit_NeoPixel-master
+    │   └─ ...
+    ├─ CrcDependency_xbee-arduino-master
+    │   └─ ...
     ├─ CrcLib
-    ?   └─ README
-    ├─ CrcDependency...
-    └─ CrcDependency...
+    │   ├─ README
+    │   └─ ...
+    ├─ Encoder
+    │   └─ ...
+    ├─ RobotUtils
+    │   └─ ...
+    └─ ...
 ```
+At this step, make sure you see README and/or LICENSE files in each subdirectory of your libraries folder, particularly in the CrcLib one, as noted above.
 
 # Making sure everything works
 Now, open the Arduino IDE and paste in the following sample code:
@@ -65,5 +77,5 @@ void loop() {
 }
 ```
 If you try compiling right away without changing the board, you should have the following error:
-
-This is normal. Now, try changing the board to `Arduino MEGA or MEGA ????`. Everything should compile successfully now.
+[[img/wrong-board-error.png|alt=wrong-board-error]]
+This is normal. Now, try changing the board to `Arduino Mega or Mega 2560`. Everything should compile successfully now.
