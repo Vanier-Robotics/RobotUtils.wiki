@@ -1,1 +1,3 @@
-This refers to the old version (v1.0.0) of RobotUtils.
+**WARNING** This refers to the *old* version ([v1.0.0](https://github.com/Vanier-Robotics/RobotUtils/releases/tag/v1.0.0)) of RobotUtils, which we used during the Avia 2023 competition. While it is currently the only tested version, the way the `Controller` class (discussed in this tutorial) works has greatly changed in newer versions. Moving forward, please refer to the tutorial on the [new `Controller` class](https://github.com/Vanier-Robotics/RobotUtils/wiki/Setting-up-the-Inputs-(new)).
+
+**THIS TUTORIAL IS WIP**
