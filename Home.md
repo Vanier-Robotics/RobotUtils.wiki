@@ -4,10 +4,10 @@ The doxygen-generated documentation can be found [here](https://vanier-robotics.
 
 In this wiki, you will find a few tutorials on how to use the library. Here is a list of currently available tutorials:
 
-* [Installing the Library](https://github.com/Vanier-Robotics/RobotUtils/wiki/Installing-the-Library)
-* [Creating your First Mode](https://github.com/Vanier-Robotics/RobotUtils/wiki/Creating-your-First-Mode)
-* [Working with Handles and Modules](https://github.com/Vanier-Robotics/RobotUtils/wiki/Working-with-Handles-and-Modules)
-* [Setting up the Inputs (old)](https://github.com/Vanier-Robotics/RobotUtils/wiki/Setting-up-the-Inputs-(old))
-* [Setting up the Inputs (new)](https://github.com/Vanier-Robotics/RobotUtils/wiki/Setting-up-the-Inputs-(new))
+* [Installing the Library](https://github.com/Vanier-Robotics/RobotUtils/wiki/1.-Installing-the-Library)
+* [Creating your First Mode](https://github.com/Vanier-Robotics/RobotUtils/wiki/2.-Creating-your-First-Mode)
+* [Working with Handles and Modules](https://github.com/Vanier-Robotics/RobotUtils/wiki/3.-Working-with-Handles-and-Modules)
+* [Setting up the Inputs (old)](https://github.com/Vanier-Robotics/RobotUtils/wiki/4a.-Setting-up-the-Inputs-(old))
+* [Setting up the Inputs (new)](https://github.com/Vanier-Robotics/RobotUtils/wiki/4b.-Setting-up-the-Inputs-(new))
 
 Have fun coding robots!
